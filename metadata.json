@@ -1,0 +1,6 @@
+{
+  "name": "Decentralized Mesh Chat",
+  "description": "A 3-node mesh chat system with message flooding, consistent hashing, and network partition tolerance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
